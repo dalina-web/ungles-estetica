@@ -1,5 +1,5 @@
 {
- "gecontroleerd": "2026-12-11T18:26+00:00",
+ "gecontroleerd": "2026-12-12T08:50+00:00",
  "toelichting": "Vrije starttijden volgens de agenda van Treatwell, opgevraagd met dezelfde aanroep als de tijdkiezer van de boekwidget. Per vestiging samengevoegd over de opgevraagde behandelingen; alleen de eerste dagen met plek.",
  "bron": "widget.treatwell.es/datetime-ui/api/availability",
  "sant-just": {
@@ -88,9 +88,9 @@
      "12:15",
      "12:40",
      "13:10",
-     "13:30",
-     "13:45",
-     "14:00"
+     "14:30",
+     "15:00",
+     "15:15"
     ]
    },
    {
