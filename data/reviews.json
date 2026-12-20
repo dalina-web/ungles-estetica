@@ -1,9 +1,18 @@
 {
- "bijgewerkt": "2026-11-27",
+ "bijgewerkt": "2026-12-20",
  "selectie": "De 6 recentste reviews (op plaatsingsdatum) per vestiging die Treatwell als geverifieerd markeert (verified=true), met 4 of 5 sterren en een door de klant zelf geschreven tekst van minstens 40 tekens, zonder plaatshouder zoals <UE> in de tekst, en hoogstens een review per voornaam. Geen selectie op inhoud; tekst letterlijk overgenomen.",
  "sant-just": {
   "reviews_url": "https://www.treatwell.es/establecimiento/ungles-i-estetica-sant-just-desvern/#reviews",
   "reviews": [
+   {
+    "id": 30859698,
+    "voornaam": "MAGDA",
+    "datum": "2026-12-19",
+    "sterren": 5,
+    "tekst": "Genial, com sempre. La Valeria és un crack‼️‼️",
+    "dienst": "Pedicura semipermanente",
+    "geverifieerd": true
+   },
    {
     "id": 30587281,
     "voornaam": "Luis",
@@ -47,15 +56,6 @@
     "sterren": 5,
     "tekst": "Valeria es una gran profesional, manicura y pedicura impecables como hacía tiempo que no me la hacían. Repetiré.",
     "dienst": "Manicura, Pedicura",
-    "geverifieerd": true
-   },
-   {
-    "id": 29703928,
-    "voornaam": "Lara",
-    "datum": "2026-09-16",
-    "sterren": 5,
-    "tekst": "Me la recomendó mi prima y desde entonces no voy a ningún sitio más. Alina me deja las uñas perfectas. Se toma su tiempo y es cuidadosa. Ahora la recomiendo yo 💅🏻",
-    "dienst": "Pedicura semipermanente, Manicura semipermanente",
     "geverifieerd": true
    }
   ]

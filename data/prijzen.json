@@ -4,22 +4,22 @@
   "naam": "Ungles i Estètica Sant Just Desvern",
   "beoordeling": {
    "weightedAverage": 4.8,
-   "count": 72,
+   "count": 74,
    "dimensions": [
     {
      "name": "Ambiente",
-     "average": 4.81,
-     "count": 54
+     "average": 4.82,
+     "count": 55
     },
     {
      "name": "Limpieza",
      "average": 4.91,
-     "count": 54
+     "count": 55
     },
     {
      "name": "Empleados",
      "average": 4.86,
-     "count": 54
+     "count": 55
     }
    ],
    "displayAverage": "4,8",
@@ -981,7 +981,7 @@
   "naam": "Ungles i Estètica",
   "beoordeling": {
    "weightedAverage": 4.84,
-   "count": 194,
+   "count": 195,
    "dimensions": [
     {
      "name": "Ambiente",
