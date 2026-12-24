@@ -1,5 +1,5 @@
 {
- "gecontroleerd": "2026-12-24T14:47+00:00",
+ "gecontroleerd": "2026-12-24T20:34+00:00",
  "toelichting": "Vrije starttijden volgens de agenda van Treatwell, opgevraagd met dezelfde aanroep als de tijdkiezer van de boekwidget. Per vestiging samengevoegd over de opgevraagde behandelingen; alleen de eerste dagen met plek.",
  "bron": "widget.treatwell.es/datetime-ui/api/availability",
  "sant-just": {
@@ -9,17 +9,6 @@
    "Mujer - Manicura exprés"
   ],
   "dagen": [
-   {
-    "dag": "2026-12-24",
-    "tijden": [
-     "17:50",
-     "18:15",
-     "18:30",
-     "18:45",
-     "19:00",
-     "19:30"
-    ]
-   },
    {
     "dag": "2026-12-26",
     "tijden": [
@@ -61,6 +50,19 @@
    },
    {
     "dag": "2026-12-30",
+    "tijden": [
+     "09:30",
+     "10:00",
+     "10:15",
+     "10:30",
+     "10:45",
+     "11:00",
+     "11:15",
+     "11:30"
+    ]
+   },
+   {
+    "dag": "2026-12-31",
     "tijden": [
      "09:30",
      "10:00",
