@@ -3,27 +3,27 @@
   "venue_id": 504791,
   "naam": "Ungles i Estètica Sant Just Desvern",
   "beoordeling": {
-   "weightedAverage": 4.8,
-   "count": 74,
+   "weightedAverage": 4.81,
+   "count": 76,
    "dimensions": [
     {
      "name": "Ambiente",
      "average": 4.82,
-     "count": 55
+     "count": 57
     },
     {
      "name": "Limpieza",
      "average": 4.91,
-     "count": 55
+     "count": 57
     },
     {
      "name": "Empleados",
-     "average": 4.86,
-     "count": 55
+     "average": 4.87,
+     "count": 57
     }
    ],
    "displayAverage": "4,8",
-   "average": 4.8
+   "average": 4.81
   },
   "openingstijden": [
    {
